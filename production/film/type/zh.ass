@@ -1,0 +1,34 @@
+[Script Info]
+Title: 一水长明  /  普通话旁白
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main,Songti SC,100,&H00EAF7FF,&H00EAF7FF,&H2E13100E,&H7215120C,-1,0,0,0,100,100,2.7,0,1,4,3,2,180,180,135,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.98,0:00:13.06,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}在圆明园，最先看见的那座楼
+Dialogue: 0,0:00:13.06,0:00:14.48,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}是倒着的
+Dialogue: 0,0:00:17.56,0:00:21.10,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}风一吹，屋檐就散了
+Dialogue: 0,0:00:27.23,0:00:30.94,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}船过了桥，水面又慢慢合上
+Dialogue: 0,0:00:36.44,0:00:39.44,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}从前，皇帝住在九洲清晏
+Dialogue: 0,0:00:39.44,0:00:42.06,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}殿前殿后，都是湖
+Dialogue: 0,0:00:48.19,0:00:51.19,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}再往东，水面忽然开阔了
+Dialogue: 0,0:00:51.19,0:00:52.94,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}这里叫福海
+Dialogue: 0,0:00:57.81,0:01:01.44,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}工匠们在湖中堆起三座小岛
+Dialogue: 0,0:01:01.44,0:01:04.85,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}把传说里的仙山，搬到了北京
+Dialogue: 0,0:01:09.94,0:01:13.73,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}隔着水，三座亭子伸向湖心
+Dialogue: 0,0:01:17.19,0:01:18.85,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}到了长春园
+Dialogue: 0,0:01:18.85,0:01:22.31,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}水从铜兽嘴里喷出来
+Dialogue: 0,0:01:22.31,0:01:24.10,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}又落回池里
+Dialogue: 0,0:01:30.10,0:01:31.98,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}天快黑了
+Dialogue: 0,0:01:31.98,0:01:34.73,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}水里，又亮起了一座园子
+Dialogue: 0,0:01:39.81,0:01:42.19,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}1860年十月
+Dialogue: 0,0:01:42.19,0:01:45.85,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}英法联军洗劫并焚毁了圆明园
+Dialogue: 0,0:01:50.06,0:01:54.98,Main,,0,0,0,,{\blur1.1\xshad0\yshad4}今天，风过福海，水面还是会亮
