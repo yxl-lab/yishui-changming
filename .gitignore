@@ -1,0 +1,12 @@
+.DS_Store
+*.blend
+*.blend[0-9]*
+*.zip
+__pycache__/
+*.pyc
+.venv/
+production/film/work/
+production/film/qa/
+production/film/deliverables/
+production/film/voice/.local/
+production/film/sound/samples/
