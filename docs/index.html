@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1617">
+<meta name="description" content="《一水长明》是一部关于北京圆明园的两分钟三维短片。沿水游园，观看福海灯影与大水法的今昔对照，下载 4K 正片、Blender 工程与开源制作脚本。">
+<meta property="og:title" content="一水长明 · 圆明园">
+<meta property="og:description" content="在圆明园，最先看见的那座楼，是倒着的。两分钟，沿水游园。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yxl-lab.github.io/yishui-changming/media/poster.jpg">
+<meta property="og:url" content="https://yxl-lab.github.io/yishui-changming/">
+<link rel="canonical" href="https://yxl-lab.github.io/yishui-changming/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="media/night.jpg" fetchpriority="high">
+<title>一水长明 · 圆明园 | 两分钟三维历史短片</title>
+<link rel="stylesheet" href="film.css">
+<script defer src="film.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.8q0-2 1.8-1l12.3 7.1q1.8 1 0 2.2L7.8 20.2q-1.8 1-1.8-1Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="house" viewBox="0 0 66 56"><path d="M5 26Q18 23 33 7Q48 23 61 26Q51 30 33 26Q15 30 5 26ZM33 2v5M13 22l-6-2m46 2 6-2M17 29v9m32-9v9M27 28v8m12-8v8M3 42q13-5 30-1t30 0M11 49q9-3 22 0t22 0"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="M9 18v-3a4 4 0 0 0-1.2-3.1C5 11.5 3 10 3 6.8Q3 5 4.5 3.5 4 .9 5 1q2 .25 3.6 1.5 3.4-1 6.8 0Q17 1.25 19 1q1-.1.5 2.5Q21 5 21 6.8q0 4.6-4.8 5.1A4 4 0 0 0 15 15v5M9 20v-2c-6 1.5-5-3.5-7-3.5"/></symbol>
+</svg>
+<a class="skip" href="#chapters">跳至影片章节</a>
+<main>
+<section class="hero" id="home" aria-label="一水长明">
+  <div class="landscapes" aria-hidden="true">
+    <img src="media/night.jpg" alt="" fetchpriority="high" class="shown">
+    <img src="media/bridge.jpg" alt="" loading="lazy">
+    <img src="media/terrace.jpg" alt="" loading="lazy">
+    <img src="media/lake.jpg" alt="" loading="lazy">
+  </div>
+  <header class="wrap">
+    <a class="brand" href="#home" aria-label="圆明园，回到首页"><svg><use href="#house"/></svg><span>圆明园<small>YUANMINGYUAN</small></span></a>
+    <nav aria-label="主导航" id="nav">
+      <a href="#chapters">影片章节</a><a href="#compare">今昔对照</a><a href="#craft">幕后手记</a><a href="#files">下载</a>
+    </nav>
+    <a class="github" href="https://github.com/yxl-lab/yishui-changming"><svg><use href="#code"/></svg>GitHub <svg class="out"><use href="#external"/></svg></a>
+    <button id="menu" aria-label="展开导航" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </header>
+  <div class="wrap hero-center">
+    <div class="kicker"><i></i>三维历史短片 <b></b> 02:00 <b></b> 4K</div>
+    <h1><img src="media/title.png" alt="一水长明" width="1560" height="390" fetchpriority="high"></h1>
+    <p class="lead">在圆明园，最先看见的那座楼，<wbr>是倒着的。</p>
+    <div class="actions">
+      <a class="watch" data-time="0" href="media/film.mp4"><svg><use href="#play"/></svg>观看正片</a>
+      <a class="quiet" href="https://github.com/yxl-lab/yishui-changming/releases/download/v1.0.0/yishui-4k-zh.mp4"><svg><use href="#download"/></svg>下载 4K</a>
+    </div>
+  </div>
+  <div class="wrap hero-foot">
+    <a href="#chapters" class="explore"><span></span>沿水游园</a>
+    <div class="slide-controls" role="group" aria-label="切换园景">
+      <span class="viewname" aria-live="polite">福海灯影</span>
+      <span class="count"><em>01</em><i></i>04</span>
+      <button aria-label="上一幅园景" class="circle prev"><svg><use href="#arrow"/></svg></button>
+      <button aria-label="下一幅园景" class="circle next"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+<section id="chapters" class="wrap section">
+  <div class="section-top"><div><div class="kicker"><i></i>CHAPTERS</div><h2>影片章节</h2></div>
+    <a href="media/film.mp4" data-time="0" class="textlink">从头播放 <svg><use href="#play"/></svg></a></div>
+  <div class="chapters">
+    <a href="media/film.mp4#t=0" data-time="0"><figure><img src="media/water.jpg" alt="一阵风吹散楼阁倒影" loading="lazy"><span class="tag">00:00</span><svg><use href="#play"/></svg></figure><h3><small>01</small>水中见楼</h3></a>
+    <a href="media/film.mp4#t=24" data-time="24"><figure><img src="media/bridge.jpg" alt="乌篷船划过拱桥" loading="lazy"><span class="tag">00:24</span><svg><use href="#play"/></svg></figure><h3><small>02</small>轻舟过桥</h3></a>
+    <a href="media/film.mp4#t=45" data-time="45"><figure><img src="media/isles.jpg" alt="福海三岛" loading="lazy"><span class="tag">00:45</span><svg><use href="#play"/></svg></figure><h3><small>03</small>福海三山</h3></a>
+    <a href="media/film.mp4#t=75.5" data-time="75.5"><figure><img src="media/haiyan.jpg" alt="海晏堂前的喷泉" loading="lazy"><span class="tag">01:15</span><svg><use href="#play"/></svg></figure><h3><small>04</small>水落长春</h3></a>
+    <a href="media/film.mp4#t=87" data-time="87"><figure><img src="media/night.jpg" alt="蓬岛的灯光倒映在水里" loading="lazy"><span class="tag">01:27</span><svg><use href="#play"/></svg></figure><h3><small>05</small>灯火入夜</h3></a>
+    <a href="media/film.mp4#t=98" data-time="98"><figure><img src="media/ruins.jpg" alt="大水法残拱" loading="lazy"><span class="tag">01:38</span><svg><use href="#play"/></svg></figure><h3><small>06</small>水光仍在</h3></a>
+  </div>
+</section>
+<section id="compare" class="band">
+  <div class="wrap section grid">
+    <div class="prose">
+      <div class="kicker"><i></i>THEN &amp; NOW</div>
+      <h2>同一座石拱</h2>
+      <p>水柱交织的时候，很难看清池子后面的那座拱门。等到水声停了，拱门还在。</p>
+      <p>拖动分界线，从同一个角度看大水法和远瀛观的盛景与遗址。</p>
+      <small>两幅画面均为三维艺术复原。</small>
+    </div>
+    <div class="compare" style="--split:53%">
+      <img src="media/ruins.jpg" width="1920" height="1080" loading="lazy" alt="今日遗址意象">
+      <img class="past" src="media/fountain.jpg" width="1920" height="1080" loading="lazy" alt="清代大水法意象">
+      <span class="tag left">盛景</span><span class="tag right">遗址</span>
+      <div class="handle"><span>‹　›</span></div>
+      <input type="range" min="0" max="100" value="53" aria-label="盛景画面所占百分比">
+    </div>
+  </div>
+</section>
+<section id="craft" class="wrap section grid craft">
+  <div class="plates">
+    <img class="big" src="media/barge.jpg" loading="lazy" width="1920" height="1080" alt="微缩场景中金顶画舫驶过柳岸">
+    <img src="media/tiles.jpg" loading="lazy" width="1920" height="1080" alt="琉璃瓦上的金色挑檐">
+    <img src="media/palace.jpg" loading="lazy" width="1920" height="1080" alt="九洲清晏与后湖">
+  </div>
+  <div class="prose">
+    <div class="kicker"><i></i>BEHIND THE FILM</div>
+    <h2>一座园，两重影</h2>
+    <p>开场，镜头对着水面。风一吹，楼阁就散了。入夜，画舫和宫殿一盏盏亮起，水里又有了一座园子。</p>
+    <p>我们在 Blender 里建起一座微缩圆明园，用 18 个机位跟随水的走向。渲染水面时，Metal 从水面下的镜像机位再看一次园林，让船尾的涟漪推开灯影。</p>
+    <p>十一段普通话旁白由 AI 合成，逐句选录。讲到园林被焚毁时，拨弦与笛声退去，只留下风声和很轻的低弦。</p>
+    <a class="textlink" href="https://github.com/yxl-lab/yishui-changming/tree/main/production">查看制作手记与源码 <svg><use href="#external"/></svg></a>
+  </div>
+</section>
+<section id="files" class="band">
+  <div class="wrap section grid">
+    <div class="prose">
+      <div class="kicker"><i></i>DOWNLOADS</div>
+      <h2>收藏与再创作</h2>
+      <p>两版 4K 正片均可切换音轨，单独聆听园里的水声和配乐。工程包包含微缩园林与动画工程，内嵌旁白、配乐和混音。</p>
+      <a class="textlink" href="https://github.com/yxl-lab/yishui-changming/releases/tag/v1.0.0">发行说明与校验文件 <svg><use href="#external"/></svg></a>
+    </div>
+    <div class="files">
+      <a href="https://github.com/yxl-lab/yishui-changming/releases/download/v1.0.0/yishui-4k-zh.mp4"><span>4K 正片 · 中文字幕<small>3840 × 2160　/　24 fps　/　双音轨</small></span><em>MP4　931 MB</em><svg><use href="#download"/></svg></a>
+      <a href="https://github.com/yxl-lab/yishui-changming/releases/download/v1.0.0/yishui-4k-switchable.mp4"><span>4K 正片 · 可选字幕<small>3840 × 2160　/　24 fps　/　双音轨</small></span><em>MP4　1.10 GB</em><svg><use href="#download"/></svg></a>
+      <a href="https://github.com/yxl-lab/yishui-changming/releases/download/v1.0.0/yishui-1080p.mp4"><span>1080p 正片<small>1920 × 1080　/　中文字幕</small></span><em>MP4　89 MB</em><svg><use href="#download"/></svg></a>
+      <a href="https://github.com/yxl-lab/yishui-changming/releases/download/v1.0.0/yishui-blender.zip"><span>Blender 工程包<small>场景模型　/　动画工程　/　Blender 5.3.1</small></span><em>ZIP　134 MB</em><svg><use href="#download"/></svg></a>
+      <a href="https://github.com/yxl-lab/yishui-changming/releases/download/v1.0.0/yishui-zh.srt"><span>简体中文字幕<small>19 句　/　UTF-8</small></span><em>SRT　1 KB</em><svg><use href="#download"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap">
+  <div class="series"><a href="#home" class="brand"><svg><use href="#house"/></svg>一水长明</a>
+  <span>系列作品</span><a href="https://yxl-lab.github.io/liuli-bumie/">琉璃不灭 ↗</a><a href="https://yxl-lab.github.io/shanhe-chuding/">山河初定 ↗</a></div>
+  <div class="credits"><span>© 2026 yxl-lab　·　圆明园历史意象短片</span><a href="https://github.com/yxl-lab/yishui-changming/blob/main/THIRD_PARTY.md">素材来源与授权 ↗</a></div>
+</footer>
+<dialog id="player" aria-labelledby="film-title">
+ <div class="modal-bar"><h2 id="film-title">一水长明 <small>圆明园　 /　 02:00</small></h2><button class="circle close" aria-label="关闭放映"><svg><use href="#close"/></svg></button></div>
+ <video controls playsinline preload="none" poster="media/poster.jpg" aria-label="一水长明，圆明园三维历史短片，普通话旁白与画内中文字幕">
+  <source src="media/film.mp4" type="video/mp4">
+ </video>
+ <p class="error" hidden>在线播放暂时不可用。<a href="https://github.com/yxl-lab/yishui-changming/releases/download/v1.0.0/yishui-1080p.mp4">下载 1080p 正片</a></p>
+ <nav class="toc" aria-label="选择放映章节"></nav>
+</dialog>
+</body>
+</html>
